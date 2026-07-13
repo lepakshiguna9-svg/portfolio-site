@@ -13,9 +13,9 @@ A clean one-page portfolio website for presenting my cybersecurity and Python-fo
 
 ```text
 .
-├── index.html    # Main portfolio page
-├── styles.css    # Responsive styling and visual design
-└── README.md     # Project documentation
+|-- index.html    # Main portfolio page
+|-- styles.css    # Responsive styling and visual design
+`-- README.md     # Project documentation
 ```
 
 ## Usage and Setup
