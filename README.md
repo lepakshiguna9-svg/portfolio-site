@@ -1,29 +1,38 @@
 # Portfolio Site
 
-A simple one-page personal portfolio built with plain HTML and CSS.
+A clean one-page portfolio website for presenting my cybersecurity and Python-focused project work in a simple, recruiter-friendly format. The site is built as a static GitHub Pages portfolio with sections for an introduction, featured GitHub work, and contact details, making it a lightweight hub for sharing technical projects, security interests, and career-ready software work.
 
-## What is included
+## Key Technologies
 
-- Header with a placeholder name
-- About Me section with placeholder copy
-- Projects section prepared for GitHub projects
-- Contact section with placeholder email and LinkedIn fields
-- Responsive styling for desktop and mobile
+- HTML5 for the page structure and semantic content sections
+- CSS3 for responsive layout, spacing, typography, and visual styling
+- GitHub Pages for static hosting and deployment
+- Git and GitHub for version control and public project visibility
 
-## GitHub project data
+## Project Structure
 
-The connected GitHub account did not report any public repositories when this
-site was generated, so the Projects section contains a clean placeholder state.
-When public repositories are available, update `index.html` with each project
-name, description, README summary, tech stack, and repository link.
+```text
+.
+├── index.html    # Main portfolio page
+├── styles.css    # Responsive styling and visual design
+└── README.md     # Project documentation
+```
 
-## Enable GitHub Pages
+## Usage and Setup
 
-1. Open this repository on GitHub.
-2. Go to Settings.
-3. Select Pages in the left sidebar.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Set the branch to `main` and the folder to `/root`.
-6. Save the settings.
+This project does not require a build step or package installation.
 
-GitHub will publish the site after the first Pages build completes.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/lepakshiguna9-svg/portfolio-site.git
+   cd portfolio-site
+   ```
+
+2. Open `index.html` in a browser to view the site locally.
+
+3. To publish with GitHub Pages, open the repository settings, go to Pages, choose deployment from the `main` branch, and select the root folder.
+
+## Customization Notes
+
+Update the placeholder name, bio, project cards, email address, and LinkedIn link in `index.html` as more cybersecurity and Python projects are added. The Projects section is ready to highlight repositories with short descriptions, technology tags, and links to GitHub work.
